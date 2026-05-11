@@ -15,7 +15,7 @@ This project delivers a premium digital experience inspired by:
 # 🌐 Live Preview
 
 ```bash
-https://your-vercel-link.vercel.app
+bohemianhouseofficial.vercel.app
 ```
 
 ---
